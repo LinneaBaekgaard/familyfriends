@@ -14,8 +14,8 @@ import CategoryList from "./components/CategoryList";
 export default function Home() {
   return (
     <section className="mt-4 mb-25">
-      <CategoryList />
-      {/* <div className="flex gap-4 overflow-x-auto no-scrollbar px-4 md:px-6 text-gray-400">
+      {/* <CategoryList /> */}
+      <div className="flex gap-4 overflow-x-auto no-scrollbar px-4 md:px-6 text-gray-400">
         {["Alle", "Katte", "Hunde"].map((label) => (
           <button
             className="flex-shrink-0 flex items-center gap-3 px-6 py-3 border border-gray-300 rounded-full bg-white shadow-sm text-lg font-medium"
@@ -32,7 +32,7 @@ export default function Home() {
             {label}
           </button>
         ))}
-      </div> */}
+      </div>
       <div className="m-4 grid grid-cols-2 gap-4">
         <Suspense fallback={<div>Loading...</div>}>
           <PetList />
