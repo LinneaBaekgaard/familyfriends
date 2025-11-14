@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { CiStar } from "react-icons/ci";
 import { Suspense } from "react";
+import FavoritElement from "@/app/components/FavoritElement";
 
 async function ProductDetail({ params }) {
     const { id } = await params;
@@ -20,7 +21,8 @@ async function ProductDetail({ params }) {
                 ></Image>
                 <div>
                     <div className="absolute top-6 right-8 rounded-full bg-black/40 p-1">
-                        <CiStar size={30} color="white" />
+                        <FavoritElement id={product.id} size={40} color="white" />
+                        {/* <CiStar size={30} color="white" /> */}
                     </div>
                     <Link
                         className="absolute top-6 left-8 rounded-full bg-black/40 p-1 "
